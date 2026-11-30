@@ -1,0 +1,24 @@
+git init
+git branch -M main
+git add README.md requirements.txt .gitignore
+git commit -m "cria estrutura inicial do projeto"
+
+git switch -c feature/consultas-sql
+git add sql/
+git commit -m "adiciona consultas SQL de RH"
+git switch main
+git merge feature/consultas-sql
+
+git switch -c feature/analise-python
+git add src/ requirements.txt
+git commit -m "implementa análise exploratória em Python"
+git switch main
+git merge feature/analise-python
+
+# Depois de exportar os CSVs e executar a análise:
+git add dados/ graficos/ README.md
+git commit -m "adiciona dados e resultados da análise"
+
+# Após criar o repositório no GitHub, substitua pela URL real:
+git remote add origin URL_DO_REPOSITORIO
+git push -u origin main
