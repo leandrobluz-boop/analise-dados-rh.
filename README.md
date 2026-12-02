@@ -58,3 +58,5 @@ Foram analisados salários, departamentos e regiões, utilizando cálculos estat
 
 A análise permite identificar diferenças salariais, padrões entre departamentos e possíveis valores fora do comum.
 
+
+meu link - https://github.com/leandrobluz-boop/analise-dados-rh./edit/main/README.md
